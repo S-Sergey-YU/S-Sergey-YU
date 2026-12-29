@@ -21,8 +21,16 @@
 
 <br>
 
+## 📈 Активность
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?&theme=elegant&username=S-Sergey-YU" alt="График активности" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=S-Sergey-YU&theme=tokyonight&hide_border=true&area=true&custom_title=Contributions%20%D0%B7%D0%B0%20%D0%B3%D0%BE%D0%B4&bg_color=0d1117&color=70a5fd&line=58A6FF&point=FFFFFF&area_color=58A6FF" alt="График активности" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=S-Sergey-YU&locale=ru&hide_border=true&theme=tokyonight" alt="Streak stats" />
 </div>
 
 <!-- График активности: старый адрес github-readme-activity-graph.vercel.app больше не работает,
