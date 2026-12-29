@@ -99,7 +99,10 @@
 
 <br>
 
-## 🎒 Образование
+<details>
+<summary><h2>🎒 Образование</h2></summary>
+
+<br>
 
 <div align="center">
   <a href="https://raw.githubusercontent.com/S-Sergey-YU/S-Sergey-YU/refs/heads/main/certificate_ru.png">
@@ -120,6 +123,10 @@
     <img src="stepik_postman.png" width="280px" hspace="10px" alt="Сертификат Stepik: Postman для тестирования API" />
   </a>
 </div>
+
+<br>
+
+</details>
 
 <br>
 
